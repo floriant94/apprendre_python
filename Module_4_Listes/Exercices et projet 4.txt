@@ -1,0 +1,29 @@
+🧪 Exercice 1
+Crée une liste avec 5 nombres
+Affiche tous les éléments
+
+🧪 Exercice 2
+À xqqpartir d’une liste
+ffiche uniquement les nombres impairs
+
+🧪 Exercice 3
+alcule la somme des éléments d’une liste
+
+🧪 Exercice 4
+Trouver le plus petit nombre (min)
+
+🧪 Exercice 5 (important)
+Demande 5 nombres
+Stocke-les dans une liste
+Affiche la liste
+
+
+🧪 MINI-PROJET (TOI) :
+Demande 5 nombres
+Stocke dans une liste
+Affiche :
+la liste
+la somme
+le maximum
+les nombres pairs
+

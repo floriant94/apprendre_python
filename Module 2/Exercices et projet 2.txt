@@ -1,0 +1,41 @@
+🔥 EXERCICES (progressifs)
+
+✅ Exercice 1 (facile)
+
+Demander un nombre :
+
+0 → "Positif"
+
+< 0 → "Négatif"
+= 0 → "Zéro"
+✅ Exercice 2
+
+Demander une note :
+
+≥ 10 → "Admis"
+< 10 → "Échoué"
+✅ Exercice 3 (important 🔥)
+
+Demander un âge :
+
+< 13 → "Enfant"
+13 à 19 → "Adolescent"
+≥ 20 → "Adulte"
+✅ Exercice 4 (niveau formation)
+
+Demander un salaire :
+
+≥ 100000 → "Salaire élevé"
+50000 à 99999 → "Salaire moyen"
+< 50000 → "Salaire faible"
+🚀 MINI-PROJET (très important)
+
+👉 Programme complet :
+
+Demande :
+
+nom
+âge
+
+Affiche :
+👉 "Bonjour X, tu es [catégorie]"

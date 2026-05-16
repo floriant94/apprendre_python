@@ -1,0 +1,46 @@
+🧠 EXERCICES
+
+✅ Exercice 1
+
+Afficher les nombres de 1 à 10
+
+✅ Exercice 2
+
+Afficher :
+👉 "Bonjour" 5 fois
+
+✅ Exercice 3
+
+Afficher les nombres pairs de 0 à 20
+
+✅ Exercice 4 (important 🔥)
+
+Demander un nombre et afficher sa table de multiplication
+
+Exemple :
+
+5 x 1 = 5
+5 x 2 = 10
+...
+✅ Exercice 5 (while 🔥)
+
+Demander un mot de passe jusqu’à ce qu’il soit correct :
+
+👉 mot de passe = "python123"
+
+🚀 MINI-PROJET 1
+Demande un nombre
+Affiche la somme de 1 jusqu’à ce nombre
+
+Exemple :
+
+Entrée : 5  
+Résultat : 15
+
+🚀 MINI-PROJET 2
+Demande un nombre n
+Affiche :
+- les nombres pairs jusqu’à n
+- les nombres impairs jusqu’à n
+- la somme de 1 à n
+- la table de multiplication de n

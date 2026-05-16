@@ -1,0 +1,44 @@
+🧠 EXERCICES (niveau formation)
+
+✅ Exercice 1
+
+Demander :
+
+nom
+âge
+
+Afficher :
+👉 "Bonjour X, tu as Y ans"
+
+✅ Exercice 2
+
+Afficher :
+👉 "Dans 5 ans, tu auras Z ans"
+
+✅ Exercice 3
+
+Créer :
+
+prix = 1500
+
+Demander quantité
+Afficher total
+
+✅ Exercice 4 (important 🔥)
+
+Demander 2 nombres
+Afficher :
+
+somme
+produit
+
+🧪 MINI-PROJET (très important)
+
+👉 Crée un programme qui :
+
+Demande :
+nom
+âge
+salaire
+Affiche :
+👉 "Bonjour X, tu gagnes Y et dans 10 ans tu auras Z ans"

@@ -1,0 +1,29 @@
+Exercice 1
+Crée une fonction qui affiche : Bonjour + ton prénom
+
+Exercice 2
+Crée une fonction qui retourne le carré d’un nombre
+
+
+Exercice 3
+Crée une fonction qui retourne :
+"Positif"
+"Négatif"
+"Zéro"
+
+Exercice 4
+Crée une fonction qui retourne le maximum d’une liste (sans utiliser max())
+
+
+Exercice 5
+Crée une fonction qui affiche la table de multiplication d’un nombre
+
+
+
+TON PROJET
+Crée :
+saisir_liste()
+calcul_somme(liste)
+max_liste(liste)
+afficher_pairs(liste)
+Puis appelle tout dans un programme principal
